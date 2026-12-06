@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creator Studio | Official Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0b12;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      background: #11111c;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #a78bfa;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: radial-gradient(circle, #35205e, #0b0b12 70%);
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 70px);
+      margin-bottom: 20px;
+    }
+
+    .hero span {
+      color: #a78bfa;
+    }
+
+    .hero p {
+      color: #c5c5d3;
+      max-width: 550px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #8b5cf6;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 35px;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: #171725;
+      padding: 30px;
+      border-radius: 16px;
+      flex: 1 1 220px;
+      max-width: 320px;
+    }
+
+    .card h3 {
+      color: #a78bfa;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #c5c5d3;
+      line-height: 1.6;
+    }
+
+    footer {
+      background: #11111c;
+      padding: 25px;
+      text-align: center;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">CREATOR.</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#content">Content</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>WELCOME TO <span>MY WORLD</span></h1>
+    <p>
+      Creating content, sharing experiences and
+      inspiring people. Welcome to my official website!
+    </p>
+    <a class="btn" href="#content">Explore My Content</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hey! I'm a content creator who loves entertaining
+      people and creating amazing videos.
+    </p>
+  </section>
+
+  <section id="content">
+    <h2>My Content</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>YouTube</h3>
+        <p>Watch my latest videos and adventures.</p>
+      </div>
+      <div class="card">
+        <h3>Instagram</h3>
+        <p>Follow my daily updates and posts.</p>
+      </div>
+      <div class="card">
+        <h3>Collaborations</h3>
+        <p>Let's create something amazing together.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <p>For collaborations and business enquiries.</p>
+    <br>
+    <a class="btn" href="mailto:creator@example.com">
+      Contact Me
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Creator Studio. All rights reserved.
+  </footer>
+
+</body>
+</html>
